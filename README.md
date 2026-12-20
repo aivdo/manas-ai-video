@@ -1,4 +1,3 @@
-
 ---
 title: MANAS AI
 emoji: 🎬
